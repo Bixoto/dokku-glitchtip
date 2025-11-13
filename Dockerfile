@@ -1,3 +1,3 @@
-FROM glitchtip/glitchtip:v5.1.1
+FROM glitchtip/glitchtip:v5.2.0
 
 COPY Procfile /code/Procfile
