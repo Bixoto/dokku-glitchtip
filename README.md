@@ -1,6 +1,6 @@
 # GlitchTip on Dokku
 
-This repository contains all the information needed to self-host a GlitchTip v3 instance on Dokku.
+This repository contains all the information needed to self-host a GlitchTip v6 instance on Dokku.
 
 This is a clone of [github.com/b-ggs/dokku-glitchtip](https://github.com/b-ggs/dokku-glitchtip).
 
