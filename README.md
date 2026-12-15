@@ -1,6 +1,6 @@
 # GlitchTip on Dokku
 
-This repository contains all the information needed to self-host a GlitchTip v6 instance on Dokku.
+This repository contains all the information needed to self-host a GlitchTip v7 instance on Dokku.
 
 This is a clone of [github.com/b-ggs/dokku-glitchtip](https://github.com/b-ggs/dokku-glitchtip).
 
@@ -61,14 +61,6 @@ Push to your new `dokku` remote to start deploying GlitchTip
 
 ```bash
 git push dokku main
-```
-
-Dokku by default does not deploy the GlitchTip Celery worker.
-
-On your Dokku host, run the Celery worker by scaling the `worker` service up to `1`.
-
-```bash
-dokku ps:scale glitchtip worker=1
 ```
 
 ### Configure HTTPS/SSL
